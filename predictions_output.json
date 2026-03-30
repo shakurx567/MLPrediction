@@ -1,0 +1,681 @@
+{
+  "training_period_comparison": [
+    {
+      "training_weeks": 4,
+      "croissant_prophet": {
+        "MAE": 6.13,
+        "RMSE": 7.67,
+        "MAPE": 9.42,
+        "Accuracy": 90.58
+      },
+      "croissant_exp_smoothing": {
+        "MAE": 5.57,
+        "RMSE": 7.75,
+        "MAPE": 8.08,
+        "Accuracy": 91.92
+      },
+      "cappuccino_prophet": {
+        "MAE": 9.0,
+        "RMSE": 10.57,
+        "MAPE": 10.13,
+        "Accuracy": 89.87
+      },
+      "cappuccino_exp_smoothing": {
+        "MAE": 7.82,
+        "RMSE": 8.85,
+        "MAPE": 8.21,
+        "Accuracy": 91.79
+      },
+      "americano_prophet": {
+        "MAE": 2.1,
+        "RMSE": 2.53,
+        "MAPE": 2.08,
+        "Accuracy": 97.92
+      },
+      "americano_exp_smoothing": {
+        "MAE": 2.03,
+        "RMSE": 2.67,
+        "MAPE": 2.02,
+        "Accuracy": 97.98
+      }
+    },
+    {
+      "training_weeks": 5,
+      "croissant_prophet": {
+        "MAE": 6.46,
+        "RMSE": 7.56,
+        "MAPE": 9.69,
+        "Accuracy": 90.31
+      },
+      "croissant_exp_smoothing": {
+        "MAE": 5.16,
+        "RMSE": 7.7,
+        "MAPE": 7.35,
+        "Accuracy": 92.65
+      },
+      "cappuccino_prophet": {
+        "MAE": 8.55,
+        "RMSE": 10.43,
+        "MAPE": 9.72,
+        "Accuracy": 90.28
+      },
+      "cappuccino_exp_smoothing": {
+        "MAE": 8.36,
+        "RMSE": 9.31,
+        "MAPE": 8.7,
+        "Accuracy": 91.3
+      },
+      "americano_prophet": {
+        "MAE": 4.76,
+        "RMSE": 5.17,
+        "MAPE": 4.73,
+        "Accuracy": 95.27
+      },
+      "americano_exp_smoothing": {
+        "MAE": 1.83,
+        "RMSE": 2.63,
+        "MAPE": 1.82,
+        "Accuracy": 98.18
+      }
+    },
+    {
+      "training_weeks": 6,
+      "croissant_prophet": {
+        "MAE": 6.49,
+        "RMSE": 7.73,
+        "MAPE": 9.74,
+        "Accuracy": 90.26
+      },
+      "croissant_exp_smoothing": {
+        "MAE": 5.26,
+        "RMSE": 7.84,
+        "MAPE": 7.54,
+        "Accuracy": 92.46
+      },
+      "cappuccino_prophet": {
+        "MAE": 8.37,
+        "RMSE": 10.48,
+        "MAPE": 9.32,
+        "Accuracy": 90.68
+      },
+      "cappuccino_exp_smoothing": {
+        "MAE": 8.69,
+        "RMSE": 9.38,
+        "MAPE": 9.08,
+        "Accuracy": 90.92
+      },
+      "americano_prophet": {
+        "MAE": 5.68,
+        "RMSE": 6.1,
+        "MAPE": 5.59,
+        "Accuracy": 94.41
+      },
+      "americano_exp_smoothing": {
+        "MAE": 2.33,
+        "RMSE": 3.06,
+        "MAPE": 2.32,
+        "Accuracy": 97.68
+      }
+    },
+    {
+      "training_weeks": 7,
+      "croissant_prophet": {
+        "MAE": 6.77,
+        "RMSE": 8.44,
+        "MAPE": 10.43,
+        "Accuracy": 89.57
+      },
+      "croissant_exp_smoothing": {
+        "MAE": 5.36,
+        "RMSE": 7.9,
+        "MAPE": 7.69,
+        "Accuracy": 92.31
+      },
+      "cappuccino_prophet": {
+        "MAE": 8.96,
+        "RMSE": 11.08,
+        "MAPE": 9.79,
+        "Accuracy": 90.21
+      },
+      "cappuccino_exp_smoothing": {
+        "MAE": 8.52,
+        "RMSE": 9.42,
+        "MAPE": 8.87,
+        "Accuracy": 91.13
+      },
+      "americano_prophet": {
+        "MAE": 6.09,
+        "RMSE": 6.48,
+        "MAPE": 6.05,
+        "Accuracy": 93.95
+      },
+      "americano_exp_smoothing": {
+        "MAE": 2.54,
+        "RMSE": 3.38,
+        "MAPE": 2.51,
+        "Accuracy": 97.49
+      }
+    },
+    {
+      "training_weeks": 8,
+      "croissant_prophet": {
+        "MAE": 8.41,
+        "RMSE": 10.09,
+        "MAPE": 12.95,
+        "Accuracy": 87.05
+      },
+      "croissant_exp_smoothing": {
+        "MAE": 5.45,
+        "RMSE": 7.95,
+        "MAPE": 7.78,
+        "Accuracy": 92.22
+      },
+      "cappuccino_prophet": {
+        "MAE": 9.59,
+        "RMSE": 11.69,
+        "MAPE": 10.4,
+        "Accuracy": 89.6
+      },
+      "cappuccino_exp_smoothing": {
+        "MAE": 9.09,
+        "RMSE": 10.02,
+        "MAPE": 9.48,
+        "Accuracy": 90.52
+      },
+      "americano_prophet": {
+        "MAE": 6.63,
+        "RMSE": 7.33,
+        "MAPE": 6.68,
+        "Accuracy": 93.32
+      },
+      "americano_exp_smoothing": {
+        "MAE": 2.57,
+        "RMSE": 3.2,
+        "MAPE": 2.54,
+        "Accuracy": 97.46
+      }
+    }
+  ],
+  "default_predictions": {
+    "croissant": {
+      "prophet": {
+        "predictions": [
+          {
+            "Date": "2025-10-17 00:00:00",
+            "Predicted": 80
+          },
+          {
+            "Date": "2025-10-18 00:00:00",
+            "Predicted": 80
+          },
+          {
+            "Date": "2025-10-19 00:00:00",
+            "Predicted": 82
+          },
+          {
+            "Date": "2025-10-20 00:00:00",
+            "Predicted": 81
+          },
+          {
+            "Date": "2025-10-21 00:00:00",
+            "Predicted": 83
+          },
+          {
+            "Date": "2025-10-22 00:00:00",
+            "Predicted": 86
+          },
+          {
+            "Date": "2025-10-23 00:00:00",
+            "Predicted": 82
+          },
+          {
+            "Date": "2025-10-24 00:00:00",
+            "Predicted": 83
+          },
+          {
+            "Date": "2025-10-25 00:00:00",
+            "Predicted": 84
+          },
+          {
+            "Date": "2025-10-26 00:00:00",
+            "Predicted": 86
+          },
+          {
+            "Date": "2025-10-27 00:00:00",
+            "Predicted": 84
+          },
+          {
+            "Date": "2025-10-28 00:00:00",
+            "Predicted": 87
+          },
+          {
+            "Date": "2025-10-29 00:00:00",
+            "Predicted": 90
+          },
+          {
+            "Date": "2025-10-30 00:00:00",
+            "Predicted": 86
+          },
+          {
+            "Date": "2025-10-31 00:00:00",
+            "Predicted": 86
+          },
+          {
+            "Date": "2025-11-01 00:00:00",
+            "Predicted": 87
+          },
+          {
+            "Date": "2025-11-02 00:00:00",
+            "Predicted": 89
+          },
+          {
+            "Date": "2025-11-03 00:00:00",
+            "Predicted": 87
+          },
+          {
+            "Date": "2025-11-04 00:00:00",
+            "Predicted": 90
+          },
+          {
+            "Date": "2025-11-05 00:00:00",
+            "Predicted": 93
+          },
+          {
+            "Date": "2025-11-06 00:00:00",
+            "Predicted": 89
+          },
+          {
+            "Date": "2025-11-07 00:00:00",
+            "Predicted": 90
+          },
+          {
+            "Date": "2025-11-08 00:00:00",
+            "Predicted": 90
+          },
+          {
+            "Date": "2025-11-09 00:00:00",
+            "Predicted": 92
+          },
+          {
+            "Date": "2025-11-10 00:00:00",
+            "Predicted": 91
+          },
+          {
+            "Date": "2025-11-11 00:00:00",
+            "Predicted": 93
+          },
+          {
+            "Date": "2025-11-12 00:00:00",
+            "Predicted": 96
+          },
+          {
+            "Date": "2025-11-13 00:00:00",
+            "Predicted": 92
+          }
+        ],
+        "metrics": {
+          "MAE": 8.41,
+          "RMSE": 10.09,
+          "MAPE": 12.95
+        }
+      },
+      "exp_smoothing": {
+        "predictions": [
+          67,
+          68,
+          70,
+          69,
+          71,
+          74,
+          71,
+          71,
+          71,
+          73,
+          72,
+          74,
+          78,
+          75,
+          74,
+          75,
+          77,
+          75,
+          78,
+          81,
+          78,
+          77,
+          78,
+          80,
+          79,
+          81,
+          84,
+          82
+        ],
+        "metrics": {
+          "MAE": 5.45,
+          "RMSE": 7.95,
+          "MAPE": 7.78
+        }
+      }
+    },
+    "cappuccino": {
+      "prophet": {
+        "predictions": [
+          {
+            "Date": "2025-10-17 00:00:00",
+            "Predicted": 95
+          },
+          {
+            "Date": "2025-10-18 00:00:00",
+            "Predicted": 94
+          },
+          {
+            "Date": "2025-10-19 00:00:00",
+            "Predicted": 96
+          },
+          {
+            "Date": "2025-10-20 00:00:00",
+            "Predicted": 91
+          },
+          {
+            "Date": "2025-10-21 00:00:00",
+            "Predicted": 98
+          },
+          {
+            "Date": "2025-10-22 00:00:00",
+            "Predicted": 100
+          },
+          {
+            "Date": "2025-10-23 00:00:00",
+            "Predicted": 92
+          },
+          {
+            "Date": "2025-10-24 00:00:00",
+            "Predicted": 95
+          },
+          {
+            "Date": "2025-10-25 00:00:00",
+            "Predicted": 94
+          },
+          {
+            "Date": "2025-10-26 00:00:00",
+            "Predicted": 96
+          },
+          {
+            "Date": "2025-10-27 00:00:00",
+            "Predicted": 91
+          },
+          {
+            "Date": "2025-10-28 00:00:00",
+            "Predicted": 99
+          },
+          {
+            "Date": "2025-10-29 00:00:00",
+            "Predicted": 101
+          },
+          {
+            "Date": "2025-10-30 00:00:00",
+            "Predicted": 92
+          },
+          {
+            "Date": "2025-10-31 00:00:00",
+            "Predicted": 95
+          },
+          {
+            "Date": "2025-11-01 00:00:00",
+            "Predicted": 94
+          },
+          {
+            "Date": "2025-11-02 00:00:00",
+            "Predicted": 96
+          },
+          {
+            "Date": "2025-11-03 00:00:00",
+            "Predicted": 92
+          },
+          {
+            "Date": "2025-11-04 00:00:00",
+            "Predicted": 99
+          },
+          {
+            "Date": "2025-11-05 00:00:00",
+            "Predicted": 101
+          },
+          {
+            "Date": "2025-11-06 00:00:00",
+            "Predicted": 92
+          },
+          {
+            "Date": "2025-11-07 00:00:00",
+            "Predicted": 96
+          },
+          {
+            "Date": "2025-11-08 00:00:00",
+            "Predicted": 95
+          },
+          {
+            "Date": "2025-11-09 00:00:00",
+            "Predicted": 97
+          },
+          {
+            "Date": "2025-11-10 00:00:00",
+            "Predicted": 92
+          },
+          {
+            "Date": "2025-11-11 00:00:00",
+            "Predicted": 99
+          },
+          {
+            "Date": "2025-11-12 00:00:00",
+            "Predicted": 101
+          },
+          {
+            "Date": "2025-11-13 00:00:00",
+            "Predicted": 93
+          }
+        ],
+        "metrics": {
+          "MAE": 9.59,
+          "RMSE": 11.69,
+          "MAPE": 10.4
+        }
+      },
+      "exp_smoothing": {
+        "predictions": [
+          113,
+          112,
+          114,
+          110,
+          117,
+          119,
+          112,
+          118,
+          117,
+          119,
+          114,
+          121,
+          123,
+          117,
+          122,
+          121,
+          123,
+          119,
+          126,
+          128,
+          121,
+          127,
+          126,
+          128,
+          123,
+          131,
+          133,
+          126
+        ],
+        "metrics": {
+          "MAE": 9.09,
+          "RMSE": 10.02,
+          "MAPE": 9.48
+        }
+      }
+    },
+    "americano": {
+      "prophet": {
+        "predictions": [
+          {
+            "Date": "2025-10-17 00:00:00",
+            "Predicted": 105
+          },
+          {
+            "Date": "2025-10-18 00:00:00",
+            "Predicted": 105
+          },
+          {
+            "Date": "2025-10-19 00:00:00",
+            "Predicted": 104
+          },
+          {
+            "Date": "2025-10-20 00:00:00",
+            "Predicted": 105
+          },
+          {
+            "Date": "2025-10-21 00:00:00",
+            "Predicted": 108
+          },
+          {
+            "Date": "2025-10-22 00:00:00",
+            "Predicted": 110
+          },
+          {
+            "Date": "2025-10-23 00:00:00",
+            "Predicted": 108
+          },
+          {
+            "Date": "2025-10-24 00:00:00",
+            "Predicted": 107
+          },
+          {
+            "Date": "2025-10-25 00:00:00",
+            "Predicted": 107
+          },
+          {
+            "Date": "2025-10-26 00:00:00",
+            "Predicted": 106
+          },
+          {
+            "Date": "2025-10-27 00:00:00",
+            "Predicted": 106
+          },
+          {
+            "Date": "2025-10-28 00:00:00",
+            "Predicted": 109
+          },
+          {
+            "Date": "2025-10-29 00:00:00",
+            "Predicted": 112
+          },
+          {
+            "Date": "2025-10-30 00:00:00",
+            "Predicted": 110
+          },
+          {
+            "Date": "2025-10-31 00:00:00",
+            "Predicted": 109
+          },
+          {
+            "Date": "2025-11-01 00:00:00",
+            "Predicted": 109
+          },
+          {
+            "Date": "2025-11-02 00:00:00",
+            "Predicted": 108
+          },
+          {
+            "Date": "2025-11-03 00:00:00",
+            "Predicted": 108
+          },
+          {
+            "Date": "2025-11-04 00:00:00",
+            "Predicted": 111
+          },
+          {
+            "Date": "2025-11-05 00:00:00",
+            "Predicted": 114
+          },
+          {
+            "Date": "2025-11-06 00:00:00",
+            "Predicted": 112
+          },
+          {
+            "Date": "2025-11-07 00:00:00",
+            "Predicted": 111
+          },
+          {
+            "Date": "2025-11-08 00:00:00",
+            "Predicted": 110
+          },
+          {
+            "Date": "2025-11-09 00:00:00",
+            "Predicted": 110
+          },
+          {
+            "Date": "2025-11-10 00:00:00",
+            "Predicted": 110
+          },
+          {
+            "Date": "2025-11-11 00:00:00",
+            "Predicted": 113
+          },
+          {
+            "Date": "2025-11-12 00:00:00",
+            "Predicted": 115
+          },
+          {
+            "Date": "2025-11-13 00:00:00",
+            "Predicted": 114
+          }
+        ],
+        "metrics": {
+          "MAE": 6.63,
+          "RMSE": 7.33,
+          "MAPE": 6.68
+        }
+      },
+      "exp_smoothing": {
+        "predictions": [
+          96,
+          95,
+          95,
+          95,
+          98,
+          101,
+          99,
+          97,
+          97,
+          96,
+          97,
+          100,
+          102,
+          101,
+          98,
+          98,
+          97,
+          98,
+          101,
+          103,
+          102,
+          100,
+          99,
+          99,
+          99,
+          102,
+          104,
+          103
+        ],
+        "metrics": {
+          "MAE": 2.57,
+          "RMSE": 3.2,
+          "MAPE": 2.54
+        }
+      }
+    }
+  }
+}
